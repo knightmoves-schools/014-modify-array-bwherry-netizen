@@ -5,8 +5,9 @@ public class Calendar
 
     public void FindCurrentSeason(){
 
-        string Seasons[1] = "Autumn"; 
+        Seasons[1] = "Autumn"; 
         
     }
 }
+
 
